@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اختبر نفسك - EduMotion</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="assets/images/logo.webp" alt="EduMotion Logo" class="logo-img">
+                <h1>EduMotion</h1>
+            </div>
+            <nav class="nav">
+                <a href="index.html" class="nav-link">الرئيسية</a>
+                <a href="lesson.html" class="nav-link">الدرس التفاعلي</a>
+                <a href="quiz.html" class="nav-link active">اختبر نفسك</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="quiz-hero">
+            <div class="container">
+                <h2 class="quiz-title">اختبر تفاعلك</h2>
+                <p class="quiz-intro">
+                    هل فهمت كيف تساعد الرسوم المتحركة في التعليم؟ جرب هذا الاختبار البسيط!
+                </p>
+            </div>
+        </section>
+
+        <section class="quiz-content">
+            <div class="container">
+                <div class="quiz-container">
+                    <div class="quiz-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                        <span class="progress-text" id="progressText">السؤال 1 من 3</span>
+                    </div>
+
+                    <div class="quiz-question" id="quizQuestion">
+                        <h3 id="questionTitle">السؤال الأول</h3>
+                        <p id="questionText">ما هي الفائدة الرئيسية من استخدام الرسوم المتحركة في التعليم؟</p>
+
+                        <div class="quiz-options" id="quizOptions">
+                            <button class="option-btn" data-answer="a" onclick="selectAnswer('a')">
+                                <span class="option-letter">أ</span>
+                                <span class="option-text">تجعل التعلم أكثر متعة</span>
+                            </button>
+                            <button class="option-btn" data-answer="b" onclick="selectAnswer('b')">
+                                <span class="option-letter">ب</span>
+                                <span class="option-text">تساعد على فهم المفاهيم المعقدة</span>
+                            </button>
+                            <button class="option-btn" data-answer="c" onclick="selectAnswer('c')">
+                                <span class="option-letter">ج</span>
+                                <span class="option-text">توفير الوقت في الشرح</span>
+                            </button>
+                            <button class="option-btn" data-answer="d" onclick="selectAnswer('d')">
+                                <span class="option-letter">د</span>
+                                <span class="option-text">جميع ما سبق</span>
+                            </button>
+                        </div>
+
+                        <div class="quiz-feedback" id="quizFeedback" style="display: none;">
+                            <div class="feedback-content">
+                                <i class="feedback-icon" id="feedbackIcon"></i>
+                                <p class="feedback-text" id="feedbackText"></p>
+                            </div>
+                        </div>
+
+                        <div class="quiz-navigation">
+                            <button class="nav-btn" id="nextBtn" onclick="nextQuestion()" style="display: none;">
+                                <i class="fas fa-arrow-left"></i>
+                                التالي
+                            </button>
+                            <button class="nav-btn" id="finishBtn" onclick="showResults()" style="display: none;">
+                                <i class="fas fa-check"></i>
+                                انهاء الاختبار
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="quiz-results" id="quizResults" style="display: none;">
+                        <div class="results-content">
+                            <div class="results-header">
+                                <img src="assets/images/quiz-success.webp" alt="تهانينا!" class="success-image">
+                                <h3>تهانينا!</h3>
+                            </div>
+                            <div class="score-display">
+                                <div class="score-circle">
+                                    <span class="score-number" id="scoreNumber">0</span>
+                                    <span class="score-total">/3</span>
+                                </div>
+                                <p class="score-text" id="scoreText">نتيجة ممتازة!</p>
+                            </div>
+                            <div class="results-actions">
+                                <button class="action-btn primary" onclick="restartQuiz()">
+                                    <i class="fas fa-redo"></i>
+                                    إعادة الاختبار
+                                </button>
+                                <a href="index.html" class="action-btn secondary">
+                                    <i class="fas fa-home"></i>
+                                    العودة للرئيسية
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="celebration-video">
+                    <div class="video-container">
+                        <video autoplay loop class="celebration-video-element">
+                            <source src="assets/videos/celebration.mp4" type="video/mp4">
+                        </video>
+                        <div class="video-overlay">
+                            <h3>🎉 احتفل بنجاحك!</h3>
+                            <p>لقد أكملت الدرس بنجاح</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-project">
+            <div class="container">
+                <div class="about-content">
+                    <h3>عن المشروع</h3>
+                    <p>
+                        هذا المشروع التعليمي التفاعلي تم تطويره لتوضيح أهمية الرسوم المتحركة والوسائط المتعددة في
+                        التعليم.
+                        بعض المحتوى في هذا الموقع تم توليده باستخدام الذكاء الصناعي، بما في ذلك النصوص التوضيحية
+                        والتعليقات الصوتية.
+                    </p>
+                    <div class="tech-stack">
+                        <h4>التقنيات المستخدمة:</h4>
+                        <div class="tech-items">
+                            <span class="tech-item">HTML5</span>
+                            <span class="tech-item">CSS3</span>
+                            <span class="tech-item">JavaScript</span>
+                            <span class="tech-item">الذكاء الصناعي</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 EduMotion - مشروع تعليمي تفاعلي</p>
+            <p class="ai-credit">بعض المحتوى تم توليده باستخدام الذكاء الصناعي</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

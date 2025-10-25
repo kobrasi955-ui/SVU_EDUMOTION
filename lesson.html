@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الدرس التفاعلي - EduMotion</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="assets/images/logo.webp" alt="EduMotion Logo" class="logo-img">
+                <h1>EduMotion</h1>
+            </div>
+            <nav class="nav">
+                <a href="index.html" class="nav-link">الرئيسية</a>
+                <a href="lesson.html" class="nav-link active">الدرس التفاعلي</a>
+                <a href="quiz.html" class="nav-link">اختبر نفسك</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="lesson-hero">
+            <div class="container">
+                <h2 class="lesson-title">الرسوم المتحركة في التعليم</h2>
+                <p class="lesson-intro">
+                    تُستخدم الرسوم المتحركة لشرح المفاهيم المعقدة بطريقة بصرية ممتعة، مثل حركة الكواكب أو طريقة عمل
+                    القلب. عندما نرى الأشياء تتحرك، يصبح فهمها أسهل وأكثر وضوحاً.
+                </p>
+            </div>
+        </section>
+
+        <section class="lesson-content">
+            <div class="container">
+                <div class="lesson-media">
+                    <div class="video-section">
+                        <div class="video-container">
+                            <video controls class="lesson-video" poster="assets/images/animation-poster.webp"
+                                muted="false">
+                                <source src="assets/videos/animation-lesson.mp4" type="video/mp4">
+                                متصفحك لا يدعم تشغيل الفيديو
+                            </video>
+                        </div>
+
+                    </div>
+
+                    <div class="text-animations">
+                        <div class="animated-text" data-delay="0">
+                            <h3>🎯 الهدف من الدرس</h3>
+                            <p>فهم كيفية استخدام الرسوم المتحركة في التعليم</p>
+                        </div>
+                        <div class="animated-text" data-delay="1000">
+                            <h3>📚 المفاهيم الأساسية</h3>
+                            <p>الحركة تساعد على تصور العمليات المعقدة</p>
+                        </div>
+                        <div class="animated-text" data-delay="2000">
+                            <h3>💡 التطبيق العملي</h3>
+                            <p>استخدام الرسوم المتحركة في شرح العلوم والرياضيات</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="student-showcase">
+                    <img src="assets/images/student-avatar.webp" alt="طلاب يتعلمون" class="student-img">
+                </div>
+
+                <div class="interactive-elements">
+                    <div class="animation-demo">
+                        <h3>جرب بنفسك!</h3>
+                        <div class="demo-container">
+                            <div class="planet-demo">
+                                <div class="sun"></div>
+                                <div class="planet" id="planet"></div>
+                                <div class="orbit"></div>
+                            </div>
+                            <button class="demo-button" onclick="startPlanetAnimation()">
+                                <i class="fas fa-rocket"></i>
+                                شاهد حركة الكواكب
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="sound-effects">
+                        <h3>المؤثرات الصوتية</h3>
+                        <div class="sound-buttons">
+                            <button class="sound-btn" onclick="playSound('success')">
+                                <i class="fas fa-check"></i>
+                                صوت النجاح
+                            </button>
+                            <button class="sound-btn" onclick="playSound('click')">
+                                <i class="fas fa-mouse-pointer"></i>
+                                صوت النقر
+                            </button>
+                            <button class="sound-btn" onclick="playSound('notification')">
+                                <i class="fas fa-bell"></i>
+                                صوت التنبيه
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lesson-navigation">
+                    <a href="index.html" class="nav-button prev">
+                        <i class="fas fa-arrow-right"></i>
+                        العودة للرئيسية
+                    </a>
+                    <a href="quiz.html" class="nav-button next">
+                        <i class="fas fa-question-circle"></i>
+                        اختبر نفسك
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 EduMotion - مشروع تعليمي تفاعلي</p>
+            <p class="ai-credit">النص والصوت تم توليدهما باستخدام الذكاء الصناعي</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
